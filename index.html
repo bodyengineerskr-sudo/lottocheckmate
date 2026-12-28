@@ -1,0 +1,905 @@
+<!doctype html>
+<html lang="ko">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>로또체크메이트 — 로또 6/45 당첨결과·슬롯 추천·사주 오행·실수령 계산기</title>
+<meta name="description" content="로또체크메이트 — 로또 6/45 최근 10회 당첨번호와 등수별 당첨금·세후 실수령, 슬롯머신 5게임 번호 추천, 생년월일 사주 오행·띠 기반 5게임, 꿈해몽 키워드 44종 번호 변환기, 다음 추첨 실시간 카운트다운, 1등 실수령 인생 환산기, 최근 10회 실측 출현 통계와 1등까지 평균 몇 년 계산기, 당첨금 세금 실수령 계산기, 판매시간·수령방법·지급기한 안내를 제공하는 무료 비공식 정보·재미 서비스. 이름·생년월일과 저장한 번호는 브라우저에서만 계산·보관되며 서버로 전송되지 않습니다.">
+<meta name="keywords" content="로또 당첨번호, 로또 1256회, 로또 1257회, 로또 당첨금, 로또 세금 계산기, 로또 실수령액, 로또 실수령 인생 환산기, 로또 번호 추천, 슬롯 번호, 사주 로또, 꿈해몽 로또 번호, 로또 추첨 카운트다운, 로또 최근 10회 통계, 로또 1등 평균 몇 년, 로또 판매시간 마감, 로또 수령방법, 지급기한">
+<meta name="robots" content="index, follow">
+<meta name="theme-color" content="#1f5fd6">
+<script>try{if(localStorage.getItem('lcm_theme')==='dark')document.documentElement.setAttribute('data-theme','dark');}catch(e){}</script>
+<link rel="canonical" href="https://bodyengineerskr-sudo.github.io/lottocheckmate/">
+<meta property="og:url" content="https://bodyengineerskr-sudo.github.io/lottocheckmate/">
+<link rel="icon" href="assets/favicon.svg" type="image/svg+xml">
+<link rel="manifest" href="manifest.json">
+<link rel="stylesheet" href="styles.css?v=20261228c">
+<meta property="og:type" content="website">
+<meta property="og:locale" content="ko_KR">
+<meta property="og:site_name" content="로또체크메이트">
+<meta property="og:title" content="로또체크메이트 — 로또 6/45 당첨결과·슬롯 추천·사주 오행·실수령 계산기">
+<meta property="og:description" content="최근 10회 당첨번호·세후 실수령, 슬롯머신 5게임, 사주 오행·띠 기반 5게임, 당첨금 세금 계산기, 수령방법·지급기한까지 한 곳에서. 비공식 정보·재미 서비스.">
+<meta property="og:image" content="https://bodyengineerskr-sudo.github.io/lottocheckmate/assets/og-card.png">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="로또체크메이트 — 로또 6/45 당첨결과·번호 추천·실수령 계산기">
+<meta name="twitter:description" content="최근 10회 당첨번호, 슬롯 5게임, 사주 오행 5게임, 실수령 계산기, 수령방법 가이드.">
+<meta name="twitter:image" content="https://bodyengineerskr-sudo.github.io/lottocheckmate/assets/og-card.png">
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "WebApplication",
+      "name": "로또체크메이트 — 로또 6/45 정보·재미 도구",
+      "alternateName": "로또체크메이트 (LottoCheckMate)",
+      "applicationCategory": "EntertainmentApplication",
+      "operatingSystem": "Any (웹 브라우저)",
+      "inLanguage": "ko-KR",
+      "isAccessibleForFree": true,
+      "offers": { "@type": "Offer", "price": "0", "priceCurrency": "KRW" },
+      "description": "로또 6/45 최근 10회 당첨번호·등수별 당첨금과 세후 실수령, 슬롯머신 5게임 번호 추천, 생년월일 사주 오행·띠 기반 5게임, 당첨금 세금 실수령 계산기, 수령방법·지급기한 D-Day 안내를 제공하는 무료 비공식 정보·재미 서비스. 이름·생년월일은 브라우저 안에서만 계산됩니다.",
+      "featureList": [
+        "최근 10회(1247~1256회) 당첨번호·보너스번호·등수별 당첨금·세후 실수령·당첨 게임 수",
+        "내 번호 6개 대조기 — 최근 10회 자동 채점",
+        "슬롯머신 애니메이션 5게임 번호 추천 (고정수·제외수·겹치지 않는 분산 모드·이미지 저장)",
+        "생년월일 사주 오행·12간지 띠·60갑자 기반 결정론적 5게임 (100% 브라우저 로컬 계산)",
+        "당첨금 세금·실수령액 계산기와 증여재산 공제 참고표",
+        "등수별 수령처·인터넷 구매 온라인 수령 개편·페이코 복권지갑·지급기한 1년 D-Day 계산기",
+        "다음 추첨 실시간 KST 카운트다운 (추첨 후 자동 다음 주 회차)",
+        "내 번호 즐겨찾기 저장함(localStorage)과 최근 10회 일괄 채점",
+        "1등 되면 뭐 하지? 세후 실수령 인생 환산기 — 연봉·월 생활비·국밥·예금 이자 환산",
+        "꿈해몽 키워드 44종 → 회차별 결정론적 번호 변환기",
+        "최근 10회(1247~1256회) 실측 출현 통계와 1등까지 평균 몇 년 계산기"
+      ]
+    },
+    {
+      "@type": "FAQPage",
+      "mainEntity": [
+        {
+          "@type": "Question",
+          "name": "로또 당첨금 세금은 어떻게 계산되나요?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "200만 원 이하 당첨금은 비과세입니다. 200만 원을 초과하면 복권 구입비 1,000원을 공제한 과세표준에 대해 3억 원 이하 구간은 소득세 20%, 3억 원 초과 구간은 소득세 30%(누진)가 적용되고, 여기에 소득세의 10%인 지방소득세가 더해집니다. 각 단계에서 10원 미만은 절사합니다. 실제 세액은 개인 상황에 따라 다를 수 있으므로 세무사 또는 관할 세무서에서 확인하세요."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "인터넷으로 구매한 로또가 200만 원을 넘으면 어디서 받나요?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "2027년 1월 9일 추첨분(1258회)부터 인터넷 구매 로또의 200만 원 초과 당첨금은 은행 방문 없이 동행복권 예치금 계좌로 온라인 수령할 수 있습니다. 1258회 이전 추첨분은 기존처럼 NH농협은행 영업점을 방문해야 하며, 판매점에서 구매한 종이 복권은 계속 NH농협은행 영업점(본점 또는 지역 지점) 방문이 필요합니다."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "로또 당첨금 지급기한은 얼마나 되나요?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "당첨금 지급기한은 추첨일로부터 1년입니다. 지급 개시일은 추첨일 다음 날이며, 기한이 지난 당첨금은 지급되지 않으므로 위 지급기한 계산기로 미리 확인하세요."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "지역 농·축협에서도 당첨금을 받을 수 있나요?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "200만 원을 초과하는 당첨금은 NH농협은행 영업점(본점·지역 본부·지점)에서만 수령할 수 있으며, 지역 농업협동조합·축산업협동조합(농·축협)에서는 지급하지 않습니다. 방문 전 해당 지점에 확인하세요."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "슬롯·사주 오행 번호가 당첨 확률을 높여 주나요?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "아니요. 로또 6/45 추첨은 매 회 독립 시행이며 어떤 번호 조합도 1등 확률 1/8,145,060으로 같습니다. 슬롯과 사주 오행 조합은 재미와 참고용이며 당첨을 보장하거나 확률을 높이지 않습니다."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "페이코 복권지갑은 무엇이고 실물 복권은 어떻게 보관하나요?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "페이코 복권지갑은 2026년 8월 18일 시행된 동행복권 연계 서비스로, 복권 QR을 등록하면 당첨 알림과 미수령 당첨금 자동 지급 안내를 받을 수 있습니다. 등록·지급 조건은 동행복권과 페이코 공식 안내를 확인하세요. 복권 실물은 반드시 보관하고, 자동 지급이 확인되기 전에는 버리거나 훼손하지 마세요."
+          }
+        }
+      ]
+    }
+  ]
+}
+</script>
+</head>
+<body data-page="home">
+<a class="skip-link" href="#main">본문 건너뛰기</a>
+
+<header class="site-header">
+  <div class="wrap header-row">
+    <a class="brand" href="#draws" aria-label="로또체크메이트 홈">
+      <span class="brand-mark" aria-hidden="true">
+        <svg viewBox="0 0 32 32" xmlns="http://www.w3.org/2000/svg">
+          <circle cx="9.5" cy="16" r="6.5" fill="#f5c400"/>
+          <circle cx="16" cy="10" r="6" fill="#ffffff" fill-opacity="0.95"/>
+          <circle cx="22.5" cy="16" r="6.5" fill="#0f7b3f"/>
+          <circle cx="16" cy="16" r="2.2" fill="#1f5fd6"/>
+        </svg>
+      </span>
+      <span class="brand-text">
+        <strong data-site-name>로또체크메이트</strong>
+        <small data-site-name-en>LottoCheckMate</small>
+      </span>
+    </a>
+    <div class="header-actions">
+      <button type="button" class="fav-open-btn" id="fav-open" aria-label="즐겨찾기 · 홈 화면에 추가 안내">⭐ <span class="fav-open-label">즐겨찾기</span></button>
+      <button type="button" class="icon-btn theme-toggle" id="theme-toggle" aria-label="다크 모드로 전환" aria-pressed="false" title="라이트/다크 모드 전환">🌙</button>
+    </div>
+  </div>
+  <nav class="top-nav" aria-label="주요 메뉴">
+    <div class="wrap nav-scroll">
+      <a class="tab-link is-active" data-tab="draws" href="#draws" id="nav-draws" aria-current="page">🎯 당첨결과</a>
+      <a class="tab-link" data-tab="slot" href="#slot" id="nav-slot">🎰 슬롯 추천</a>
+      <a class="tab-link" data-tab="saju" href="#saju" id="nav-saju">🔮 사주·띠</a>
+      <a class="tab-link" data-tab="tax" href="#tax" id="nav-tax">💰 실수령 계산기</a>
+      <a class="tab-link" data-tab="guide" href="#guide" id="nav-guide">📋 수령방법·가이드</a>
+      <a class="tab-link ext" href="legal.html" id="nav-legal">⚖️ 법적 고지</a>
+    </div>
+  </nav>
+</header>
+
+<div class="legal-strip" role="note">
+  <div class="wrap legal-strip-in">
+    <span class="legal-strip-ico" aria-hidden="true">ℹ️</span>
+    <span class="unofficial-badge" id="legal-header-badge">동행복권·기획예산처·복권위원회 공식·제휴 서비스가 아닌 비공식 정보·재미 서비스입니다.</span>
+    <a class="legal-strip-link" href="https://www.dhlottery.co.kr/" target="_blank" rel="noopener noreferrer">동행복권 공식 확인 ↗</a>
+  </div>
+</div>
+
+<nav class="quick-nav" id="quick-nav" aria-label="빠른 바로가기">
+  <div class="wrap quick-nav-grid">
+    <button type="button" class="qnav-item is-active" data-qtab="draws" data-target="#draws" id="qnav-draws" aria-current="page">🎯 당첨결과</button>
+    <button type="button" class="qnav-item" data-qtab="slot" data-target="#slot" id="qnav-slot">🎰 슬롯 5게임</button>
+    <button type="button" class="qnav-item" data-qtab="saju" data-target="#saju" id="qnav-saju">🔮 사주·띠</button>
+    <button type="button" class="qnav-item" data-qtab="saju" data-target="#dream-panel" id="qnav-dream">🌙 꿈해몽</button>
+    <button type="button" class="qnav-item" data-qtab="tax" data-target="#tax" id="qnav-tax">💰 실수령</button>
+    <button type="button" class="qnav-item" data-qtab="tax" data-target="#dream-calc" id="qnav-dream-calc">😱 인생환산</button>
+    <button type="button" class="qnav-item" data-qtab="guide" data-target="#guide" id="qnav-guide">📋 수령가이드</button>
+    <button type="button" class="qnav-item" data-qtab="draws" data-target="#fav-panel" id="qnav-fav">⭐ 저장함</button>
+  </div>
+</nav>
+
+<main id="main" class="wrap">
+
+  <!-- ===================================================== 1) 당첨결과 -->
+  <section id="draws" class="panel" data-panel="draws">
+    <div class="section-head">
+      <p class="eyebrow">🎯 당첨결과</p>
+      <h1>로또 6/45 최신 당첨번호와 등수별 당첨금</h1>
+      <p class="lead">동행복권 공식 발표 기준 최근 10회(1247~1256회) 당첨번호를 정리했습니다. 모든 수치는 실제 발표·보도 실측치이며, 확인되지 않은 항목은 지어내지 않고 — 또는 “공식 발표 확인”으로 표시합니다.</p>
+    </div>
+
+    <article class="card draw-hero" id="draw-hero" aria-live="polite">
+      <div class="draw-hero-top">
+        <span class="round-chip" id="hero-round">1256회</span>
+        <span class="date-text" id="hero-date">2026-12-26 (토) 추첨</span>
+        <span class="next-chip" id="next-draw-chip">다음 추첨 1257회 · 2027-01-02 (토) 20:35 KST</span>
+      </div>
+      <div class="countdown-box" id="next-draw-countdown" role="timer" aria-live="off">
+        <span class="cd-label">⏰ 다음 추첨까지</span>
+        <strong class="cd-time" id="countdown-time">D-5일 00:00:00</strong>
+        <span class="cd-meta" id="countdown-meta">1257회 · 2027-01-02 (토) 20:35 KST</span>
+      </div>
+      <div class="ball-row" id="hero-balls" aria-label="당첨번호"></div>
+      <div class="hero-meta">
+        <span class="sales" id="hero-sales">총 판매액 123,779,558,000원</span>
+        <span class="source" id="hero-source">출처: 동행복권 공식 발표 · 언론 보도 실측치</span>
+      </div>
+      <p class="hint draw-update-note" id="draw-update-note">회차 갱신: GitHub Actions 주간 자동 확인(토 21:10 KST) · 미반영 시 동행복권 공식 확인</p>
+      <div class="table-wrap">
+        <table class="prize-table" id="hero-prize-table">
+          <caption>등수별 당첨금 · 1게임 기준 세후 실수령</caption>
+          <thead>
+            <tr><th>등수</th><th class="num">당첨금(세전)</th><th class="num">세후 실수령</th><th class="num">당첨 게임 수</th><th class="num">총 당첨금</th></tr>
+          </thead>
+          <tbody id="hero-prize-body"></tbody>
+        </table>
+      </div>
+      <div class="winner-badges" id="hero-winner-badges"></div>
+      <p class="hint table-scroll-hint">← 등수별 표는 좌우로 밀어서 전체 항목을 볼 수 있어요 →</p>
+      <div class="hero-actions">
+        <a class="btn btn-ghost" href="https://www.dhlottery.co.kr/" target="_blank" rel="noopener noreferrer">동행복권 공식 누리집에서 확인 ↗</a>
+      </div>
+    </article>
+
+    <div class="card" id="draw-history-card">
+      <div class="card-head">
+        <h2>최근 10회 당첨번호 <span class="muted">1247 ~ 1256회</span></h2>
+        <label class="select-label" for="draw-select">회차 선택
+          <select id="draw-select" aria-label="회차 선택"></select>
+        </label>
+      </div>
+      <div class="table-wrap">
+        <table class="draw-table" id="draw-history-table">
+          <thead>
+            <tr><th>회차</th><th>추첨일</th><th>당첨번호</th><th>보너스</th><th>1등 당첨금</th><th>1등 게임</th></tr>
+          </thead>
+          <tbody id="draw-history-body"></tbody>
+        </table>
+      </div>
+      <p class="hint">표의 회차를 누르면 위 카드에 해당 회차가 표시됩니다. 1255회는 1~5등 모두 정확한 원 단위 실측치이며, 공식 발표에서 확인되지 않은 등수 금액은 지어내지 않고 “공식 발표 확인”으로 안내합니다.</p>
+    </div>
+
+    <div class="card" id="checker-card">
+      <h2>내 번호 대조기 <span class="muted">최근 10회 자동 채점</span></h2>
+      <form id="checker-form" novalidate>
+        <div class="num-inputs" id="checker-inputs" role="group" aria-label="내 번호 6개 입력">
+          <input class="num-input" type="text" inputmode="numeric" maxlength="2" placeholder="01" aria-label="내 번호 1" autocomplete="off">
+          <input class="num-input" type="text" inputmode="numeric" maxlength="2" placeholder="02" aria-label="내 번호 2" autocomplete="off">
+          <input class="num-input" type="text" inputmode="numeric" maxlength="2" placeholder="03" aria-label="내 번호 3" autocomplete="off">
+          <input class="num-input" type="text" inputmode="numeric" maxlength="2" placeholder="04" aria-label="내 번호 4" autocomplete="off">
+          <input class="num-input" type="text" inputmode="numeric" maxlength="2" placeholder="05" aria-label="내 번호 5" autocomplete="off">
+          <input class="num-input" type="text" inputmode="numeric" maxlength="2" placeholder="06" aria-label="내 번호 6" autocomplete="off">
+        </div>
+        <div class="btn-row">
+          <button type="button" class="btn btn-ghost" id="checker-random">🎲 빠른 선택 (랜덤)</button>
+          <button type="button" class="btn btn-ghost" id="checker-clear">초기화</button>
+          <button type="submit" class="btn btn-primary" id="checker-submit">최근 10회 채점</button>
+        </div>
+        <p class="hint">1~45 사이 서로 다른 번호 6개를 입력하면 최근 10회와 자동으로 대조합니다. 입력한 번호는 이 브라우저에서만 쓰이며 저장·전송되지 않습니다.</p>
+        <p class="form-msg" id="checker-msg" role="alert"></p>
+      </form>
+      <div id="checker-result" hidden>
+        <p class="checker-summary" id="checker-summary"></p>
+        <div class="table-wrap">
+          <table class="checker-table" id="checker-table">
+            <thead>
+              <tr><th>회차</th><th>당첨번호</th><th>내 일치</th><th>등수</th><th>당첨금(세전)</th></tr>
+            </thead>
+            <tbody id="checker-result-body"></tbody>
+          </table>
+        </div>
+        <p class="hint">등수 판정은 6개 일치=1등, 5개+보너스=2등, 5개=3등, 4개=4등, 3개=5등 기준입니다. 표시 금액은 1게임 기준 세전 금액입니다.</p>
+      </div>
+    </div>
+
+    <div class="card" id="fav-panel">
+      <div class="card-head">
+        <h2>⭐ 내 번호 즐겨찾기 저장함 <span class="muted" id="fav-count">0세트</span></h2>
+        <button type="button" class="btn btn-primary" id="fav-grade">📊 저장한 번호 한 번에 채점</button>
+      </div>
+      <p class="fav-grade-summary" id="fav-grade-summary" role="status"></p>
+      <div id="fav-list" class="fav-list">
+        <p class="empty-state">저장한 즐겨찾기 번호가 없습니다. 슬롯·사주·꿈해몽 결과의 [⭐ 즐겨찾기 저장] 버튼을 누르면 여기에 모여요.</p>
+      </div>
+      <p class="hint">저장함은 이 브라우저의 localStorage(lcm_favorites)에만 보관되며 서버로 전송되지 않습니다. 브라우저 데이터를 지우면 함께 삭제됩니다. [📊 저장한 번호 한 번에 채점]을 누르면 최근 10회(1247~1256회)와 대조해 세트별 최고 일치 등수를 배지로 보여 드려요.</p>
+    </div>
+
+    <div class="card" id="stats-card">
+      <div class="card-head">
+        <h3>📊 최근 10회 실측 출현 통계 <span class="muted">1247~1256회 · 본번호 60개</span></h3>
+      </div>
+      <div class="stats-grid">
+        <section class="stats-block" id="stats-top5-block">
+          <h4>최다 출현 TOP 5</h4>
+          <div class="stats-top5" id="stats-top5"></div>
+        </section>
+        <section class="stats-block" id="stats-missing-block">
+          <h4>최근 10회 미출현 번호 <span class="muted" id="stats-missing-count"></span></h4>
+          <div class="ball-row" id="stats-missing"></div>
+        </section>
+      </div>
+      <section class="stats-block" id="stats-parity-block">
+        <h4>홀짝 비율 <span class="muted" id="stats-parity-label"></span></h4>
+        <div class="stack-bar stats-parity-bar" id="stats-parity-bar" role="img" aria-label="최근 10회 홀짝 비율">
+          <div class="parity-odd" id="stats-parity-odd"></div>
+          <div class="parity-even" id="stats-parity-even"></div>
+        </div>
+      </section>
+      <section class="stats-block" id="stats-bands-block">
+        <h4>번호대별 분포 <span class="muted">1~10 · 11~20 · 21~30 · 31~40 · 41~45</span></h4>
+        <div class="band-chart" id="stats-bands"></div>
+      </section>
+      <p class="hint" id="stats-note">최근 10회(60개 추첨) 실측 집계이며, 과거 빈도는 미래 추첨 확률에 영향을 주지 않습니다.</p>
+
+      <div class="life-calc" id="life-calc">
+        <h3>⏳ 1등까지 평균 몇 년? 계산기</h3>
+        <p class="hint">1등 확률 1/8,145,060 · 1게임 1,000원 기준. 주당 구매 금액을 입력하거나 슬라이더를 움직여 보세요.</p>
+        <div class="life-spend-row">
+          <label class="field" for="life-spend">주당 구매 금액 (원, 1,000~100,000)
+            <input type="text" id="life-spend" inputmode="numeric" value="5,000" autocomplete="off">
+          </label>
+        </div>
+        <input type="range" id="life-spend-range" min="1000" max="100000" step="1000" value="5000" aria-label="주당 구매 금액 슬라이더">
+        <div class="life-results">
+          <div><span>주당 게임 수</span><strong id="life-games-week">5게임</strong></div>
+          <div><span>1년 게임 수</span><strong id="life-games-year">260게임</strong></div>
+          <div class="life-hero"><span>1등까지 평균</span><strong id="life-years">약 31,327년</strong></div>
+          <div><span>총 기대 소요비</span><strong id="life-total">약 81.45억 원</strong></div>
+        </div>
+        <p class="hint" id="life-total-note">평균 8,145,060게임 × 1,000원 = 약 81.45억 원 (구매 금액과 무관하게 같은 수학적 기대값입니다).</p>
+        <div class="life-healthy" id="life-healthy">
+          <span>💡 건전 구매 권장: 주 1만 원 이하 · 도박 문제 상담 한국도박문제예방치유원 1336</span>
+          <span class="life-warn" id="life-warn" hidden>권장 금액(주 1만 원)을 넘었어요. 무리한 구매는 피해 주세요.</span>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===================================================== 2) 슬롯 번호 추천 -->
+  <section id="slot" class="panel" data-panel="slot" hidden>
+    <div class="section-head">
+      <p class="eyebrow">🎰 슬롯 번호 추천</p>
+      <h2>슬롯머신으로 뽑는 5게임 번호</h2>
+      <p class="lead">6개 릴이 01~45 숫자를 촤르륵 돌다가 왼쪽부터 차례로 멈추며 A~E 5게임을 만들어요. 고정수·제외수와 겹치지 않는 분산 모드로 원하는 방식대로 조합할 수 있습니다.</p>
+    </div>
+
+    <article class="card slot-machine" id="slot-machine">
+      <div class="slot-topbar">
+        <div class="slot-settings">
+          <button type="button" class="btn btn-ghost" id="slot-open-fixed">⚙️ 고정수 / 제외수 <span class="filter-count" id="slot-filter-count">0</span></button>
+          <button type="button" class="btn btn-ghost" id="slot-clear-fixed" hidden>필터 초기화</button>
+          <label class="switch" for="slot-spread">
+            <input type="checkbox" id="slot-spread" checked>
+            <span class="switch-track" aria-hidden="true"></span>
+            <span>겹치지 않는 분산 모드</span>
+          </label>
+        </div>
+        <button type="button" class="sound-toggle" id="sound-toggle" aria-pressed="true">🔊 사운드 ON</button>
+      </div>
+
+      <div class="filter-summary" id="slot-filter-summary"></div>
+
+      <div class="reels" id="slot-reels" aria-label="슬롯 릴 6개">
+        <div class="reel"><span class="reel-num">--</span></div>
+        <div class="reel"><span class="reel-num">--</span></div>
+        <div class="reel"><span class="reel-num">--</span></div>
+        <div class="reel"><span class="reel-num">--</span></div>
+        <div class="reel"><span class="reel-num">--</span></div>
+        <div class="reel"><span class="reel-num">--</span></div>
+      </div>
+      <div class="slot-status" id="slot-status" role="status">아래 버튼을 눌러 슬롯을 돌려 보세요</div>
+      <div class="slot-cta">
+        <button type="button" class="btn btn-primary btn-lg" id="slot-spin">🎰 슬롯 돌리기 (5게임)</button>
+      </div>
+      <div class="prob-badge" id="slot-prob-badge">1게임당 1/8,145,060 확률은 동일 · 조합은 무작위이며 당첨을 예측하지 않습니다</div>
+      <div class="legal-note" id="slot-legal-note">
+        <p>동행복권·기획예산처·복권위원회 공식·제휴 서비스가 아닌 비공식 정보·재미 서비스입니다.</p>
+        <p>로또 6/45 추첨은 매 회 독립 시행(1등 확률 1/8,145,060)이며, 모든 번호 조합·사주 오행·슬롯 결과는 재미와 참고용으로 당첨을 보장하거나 확률을 높이지 않습니다.</p>
+        <p>만 19세 미만 청소년은 복권을 구매할 수 없습니다. 과도한 구매를 주의하세요. 도박 문제 상담: 한국도박문제예방치유원 1336</p>
+      </div>
+    </article>
+
+    <div class="card" id="slot-results-card">
+      <div class="card-head">
+        <h3>추천 5게임 <span class="muted" id="slot-result-meta">아직 결과가 없습니다</span></h3>
+        <div class="btn-row compact">
+          <button type="button" class="btn btn-ghost" id="slot-copy">📋 전체 복사</button>
+          <button type="button" class="btn btn-ghost" id="slot-save-img">🖼️ 이미지 카드 저장</button>
+          <button type="button" class="btn btn-ghost" id="slot-save-history">💾 내 기록 보관</button>
+          <button type="button" class="btn btn-ghost" id="slot-fav-all">⭐ 전체 저장</button>
+        </div>
+      </div>
+      <div id="slot-results" class="games-list">
+        <p class="empty-state">슬롯을 돌리면 여기에 A~E 5게임이 표시됩니다. 각 줄의 홀짝 비율·총합·번호대 통계도 함께 보여 드려요.</p>
+      </div>
+    </div>
+
+    <div class="card" id="slot-history-card">
+      <div class="card-head">
+        <h3>내 기록 보관함 <span class="muted">이 브라우저에만 저장</span></h3>
+        <button type="button" class="btn btn-ghost" id="history-clear">전체 삭제</button>
+      </div>
+      <div id="slot-history-list" class="history-list">
+        <p class="empty-state">보관한 기록이 없습니다.</p>
+      </div>
+      <p class="hint">보관함은 이 브라우저의 localStorage에만 저장되며 서버로 전송되지 않습니다. 브라우저 데이터를 지우면 함께 삭제됩니다.</p>
+    </div>
+  </section>
+
+  <!-- ===================================================== 3) 사주·띠 추천 -->
+  <section id="saju" class="panel" data-panel="saju" hidden>
+    <div class="section-head">
+      <p class="eyebrow">🔮 사주·띠 추천</p>
+      <h2>생년월일 사주 오행으로 뽑는 5게임</h2>
+      <p class="lead">12간지 띠와 60갑자, 태어난 연·월·일(및 시)의 천간·지지 오행 분포를 계산해 부족한 오행을 보강한 5게임을 만들어요. 같은 이름·생년월일·시진·회차는 항상 같은 번호가 나오고, 회차가 바뀌면 새 번호가 생성됩니다.</p>
+    </div>
+
+    <article class="card" id="saju-form-card">
+      <div class="privacy-badge" id="saju-privacy-badge"><span aria-hidden="true">🔒</span><span>이름·생년월일은 이 기기 안에서만 계산되며 서버로 절대 전송되지 않아요.</span></div>
+      <form id="saju-form" novalidate>
+        <div class="form-grid">
+          <label class="field" for="saju-name">이름 (선택 · 별칭 가능)
+            <input type="text" id="saju-name" maxlength="20" placeholder="예: 별칭도 OK" autocomplete="off">
+          </label>
+          <label class="field" for="saju-birthdate">생년월일 (양력)
+            <input type="date" id="saju-birthdate" min="1900-01-01" max="2026-12-31" required>
+          </label>
+          <label class="field" for="saju-hour">태어난 시간
+            <select id="saju-hour">
+              <option value="-1" selected>모름 (시주 제외)</option>
+              <option value="0">자시 23:00~00:59</option>
+              <option value="1">축시 01:00~02:59</option>
+              <option value="2">인시 03:00~04:59</option>
+              <option value="3">묘시 05:00~06:59</option>
+              <option value="4">진시 07:00~08:59</option>
+              <option value="5">사시 09:00~10:59</option>
+              <option value="6">오시 11:00~12:59</option>
+              <option value="7">미시 13:00~14:59</option>
+              <option value="8">신시 15:00~16:59</option>
+              <option value="9">유시 17:00~18:59</option>
+              <option value="10">술시 19:00~20:59</option>
+              <option value="11">해시 21:00~22:59</option>
+            </select>
+          </label>
+          <label class="field" for="saju-round">추천 회차
+            <select id="saju-round">
+              <option value="1257" selected>1257회 (2027-01-02)</option>
+              <option value="1258">1258회 (2027-01-09)</option>
+              <option value="1259">1259회 (2027-01-16)</option>
+              <option value="1260">1260회 (2027-01-23)</option>
+              <option value="1261">1261회 (2027-01-30)</option>
+              <option value="1262">1262회 (2027-02-06)</option>
+            </select>
+          </label>
+        </div>
+        <p class="hint">생년월일은 양력 기준입니다. 음력 생일은 양력으로 변환한 뒤 입력해 주세요. 띠·연주는 입춘(2월 4일) 이전 출생이면 전년도 간지로 근사하고, 월주는 절기 경계를 근사하므로 정밀 만세력과 차이가 있을 수 있습니다.</p>
+        <div class="btn-row">
+          <button type="submit" class="btn btn-primary" id="saju-calc">🔮 사주 번호 계산</button>
+        </div>
+        <p class="form-msg" id="saju-msg" role="alert"></p>
+      </form>
+    </article>
+
+    <div id="saju-output" hidden>
+      <article class="card saju-profile" id="saju-profile">
+        <h3 id="saju-zodiac-title">사주 분석</h3>
+        <div class="zodiac-line" id="saju-zodiac-chips"></div>
+        <div class="pillar-grid" id="saju-pillars" aria-label="사주 기둥"></div>
+        <div class="elements-chart" id="saju-elements" aria-label="오행 분포"></div>
+        <div class="saju-advice" id="saju-advice"></div>
+      </article>
+      <article class="card" id="saju-games-card">
+        <div class="card-head">
+          <h3>회차별 사주 5게임 <span class="muted" id="saju-games-meta"></span></h3>
+          <div class="btn-row compact">
+            <button type="button" class="btn btn-ghost" id="saju-slot-reveal">🎰 슬롯으로 돌리며 보기</button>
+            <button type="button" class="btn btn-ghost" id="saju-fav-all">⭐ 전체 저장</button>
+          </div>
+        </div>
+        <div class="reels reels-saju" id="saju-reels" hidden aria-label="사주 번호 슬롯 릴">
+          <div class="reel"><span class="reel-num">--</span></div>
+          <div class="reel"><span class="reel-num">--</span></div>
+          <div class="reel"><span class="reel-num">--</span></div>
+          <div class="reel"><span class="reel-num">--</span></div>
+          <div class="reel"><span class="reel-num">--</span></div>
+          <div class="reel"><span class="reel-num">--</span></div>
+        </div>
+        <div class="games-list" id="saju-games"></div>
+      </article>
+      <div class="legal-note" id="saju-legal-note">
+        <p>동행복권·기획예산처·복권위원회 공식·제휴 서비스가 아닌 비공식 정보·재미 서비스입니다.</p>
+        <p>로또 6/45 추첨은 매 회 독립 시행(1등 확률 1/8,145,060)이며, 모든 번호 조합·사주 오행·슬롯 결과는 재미와 참고용으로 당첨을 보장하거나 확률을 높이지 않습니다.</p>
+        <p>만 19세 미만 청소년은 복권을 구매할 수 없습니다. 과도한 구매를 주의하세요. 도박 문제 상담: 한국도박문제예방치유원 1336</p>
+      </div>
+    </div>
+
+    <article class="card" id="dream-panel">
+      <div class="card-head">
+        <h3>🌙 꿈해몽 키워드 → 회차별 번호 변환기 <span class="muted">44종 · 100% 로컬</span></h3>
+        <label class="select-label" for="dream-round">회차
+          <select id="dream-round" aria-label="꿈해몽 번호 회차 선택">
+            <option value="1257" selected>1257회</option>
+            <option value="1258">1258회</option>
+            <option value="1259">1259회</option>
+            <option value="1260">1260회</option>
+            <option value="1261">1261회</option>
+            <option value="1262">1262회</option>
+          </select>
+        </label>
+      </div>
+      <div class="dream-search-row">
+        <label class="field" for="dream-search">꿈 키워드 검색
+          <input type="text" id="dream-search" maxlength="20" placeholder="예: 돼지, 뱀, 물고기" autocomplete="off">
+        </label>
+      </div>
+      <div class="dream-popular" id="dream-popular" aria-label="인기 꿈 키워드"></div>
+      <div class="dream-all-wrap">
+        <p class="hint" id="dream-all-count">전체 44종</p>
+        <div class="dream-chips" id="dream-chips"></div>
+      </div>
+      <p class="hint dream-empty" id="dream-empty" hidden>검색 결과가 없습니다. 다른 키워드로 검색해 보세요.</p>
+      <div class="dream-result" id="dream-result" hidden>
+        <div class="dream-result-head">
+          <strong id="dream-title">돼지</strong>
+          <span class="hint" id="dream-meta">1257회</span>
+        </div>
+        <p class="dream-line" id="dream-line"></p>
+        <div class="reels reels-dream" id="dream-reels" hidden aria-label="꿈해몽 번호 슬롯 릴">
+          <div class="reel"><span class="reel-num">--</span></div>
+          <div class="reel"><span class="reel-num">--</span></div>
+          <div class="reel"><span class="reel-num">--</span></div>
+          <div class="reel"><span class="reel-num">--</span></div>
+          <div class="reel"><span class="reel-num">--</span></div>
+          <div class="reel"><span class="reel-num">--</span></div>
+        </div>
+        <div class="ball-row" id="dream-balls"></div>
+        <div class="btn-row">
+          <button type="button" class="btn btn-ghost" id="dream-slot-reveal">🎰 슬롯으로 돌리며 보기</button>
+          <button type="button" class="btn btn-ghost" id="dream-fav">⭐ 즐겨찾기 저장</button>
+          <button type="button" class="btn btn-ghost" id="dream-copy">📋 복사</button>
+        </div>
+      </div>
+      <div class="legal-note dream-legal" id="dream-legal-note">
+        <p>꿈해몽과 번호 변환은 재미·참고용이며 당첨을 보장하거나 확률을 높이지 않습니다.</p>
+      </div>
+      <p class="defense-note" id="dream-panel-defense">재미·참고용(당첨 보장 없음) · 만 19세 미만 구매 불가 · 도박 문제 상담 1336</p>
+    </article>
+  </section>
+
+  <!-- ===================================================== 4) 실수령 계산기 -->
+  <section id="tax" class="panel" data-panel="tax" hidden>
+    <div class="section-head">
+      <p class="eyebrow">💰 실수령 계산기</p>
+      <h2>로또 당첨금 세금과 실수령액 계산</h2>
+      <p class="lead">200만 원 이하 비과세, 3억 원 이하 22%(소득세 20%+지방소득세 2%), 3억 원 초과 33% 구간을 적용해 소득세·지방소득세·실수령액을 계산합니다.</p>
+    </div>
+
+    <article class="card" id="tax-calc-card">
+      <form id="tax-form" novalidate>
+        <div class="tax-input-row">
+          <label class="field" for="tax-amount">당첨금 (세전, 원)
+            <input type="text" id="tax-amount" inputmode="numeric" value="2011547200" aria-label="당첨금 입력" autocomplete="off">
+          </label>
+          <div class="quick-btns" id="tax-quick" aria-label="빠른 금액 선택">
+            <button type="button" data-amount="2011547200" data-q="1256-1">1256회 1등</button>
+            <button type="button" data-amount="66169316" data-q="1256-2">1256회 2등</button>
+            <button type="button" data-amount="1000000000">10억</button>
+            <button type="button" data-amount="3000000000">30억</button>
+            <button type="button" data-amount="10000000000">100억</button>
+          </div>
+        </div>
+      </form>
+      <div class="tax-result" id="tax-result" aria-live="polite">
+        <div class="tax-net-hero">
+          <span class="label">실수령액</span>
+          <strong id="tax-net">1,380,736,960원</strong>
+          <span class="rate-chip" id="tax-rate">실수령률 68.6%</span>
+        </div>
+        <div class="stack-bar" id="tax-bar" role="img" aria-label="세금과 실수령액 비율">
+          <div class="stack-tax" id="tax-bar-tax"></div>
+          <div class="stack-net" id="tax-bar-net"></div>
+        </div>
+        <div class="stack-legend">
+          <span class="lg-tax">세금 <b id="tax-bar-tax-label">630,810,240원</b></span>
+          <span class="lg-net">실수령 <b id="tax-bar-net-label">1,380,736,960원</b></span>
+        </div>
+        <dl class="tax-breakdown">
+          <div><dt>세전 당첨금</dt><dd id="tax-gross">2,011,547,200원</dd></div>
+          <div><dt>복권 구입비 공제</dt><dd id="tax-deduction">1,000원</dd></div>
+          <div><dt>과세표준</dt><dd id="tax-base">2,011,546,200원</dd></div>
+          <div><dt>소득세 <small id="tax-bracket-note">3억 원 초과 구간 · 30% (누진)</small></dt><dd id="tax-income">573,463,860원</dd></div>
+          <div><dt>지방소득세 (소득세의 10%)</dt><dd id="tax-local">57,346,380원</dd></div>
+          <div class="row-strong"><dt>총 세금</dt><dd id="tax-total">630,810,240원</dd></div>
+        </dl>
+        <p class="hint tax-note" id="tax-note">복권 당첨금은 기타소득으로, 200만 원 초과 시 복권 구입비 1,000원을 공제한 과세표준에 소득세(3억 원 이하 20%, 3억 원 초과 30% 누진)와 그 10%의 지방소득세를 적용하며 각 단계에서 10원 미만을 절사합니다. 실제 세액은 세무사 또는 관할 세무서에서 확인하세요.</p>
+      </div>
+    </article>
+
+    <article class="card" id="dream-calc">
+      <div class="card-head">
+        <h3>😱 1등 되면 뭐 하지? <span class="muted">실수령 인생 환산기</span></h3>
+      </div>
+      <div class="dream-calc-inputs">
+        <label class="field" for="dream-salary">세후 연봉 기준 (원)
+          <input type="text" id="dream-salary" inputmode="numeric" value="50,000,000" autocomplete="off">
+        </label>
+        <label class="field" for="dream-living">월 생활비 기준 (원)
+          <input type="text" id="dream-living" inputmode="numeric" value="5,000,000" autocomplete="off">
+        </label>
+      </div>
+      <p class="hint dream-net-ref">위 실수령 계산기의 실수령액 <strong id="dream-net-ref">1,380,736,960원</strong>을 기준으로 자동 환산합니다.</p>
+      <div class="dream-life-grid" id="dream-life-results">
+        <div class="dream-life-item" data-key="salary"><span id="dream-salary-label">세후 연봉 5,000만 원 기준</span><strong id="dream-salary-years">약 27.6년치</strong></div>
+        <div class="dream-life-item" data-key="living"><span id="dream-living-label">월 생활비 500만 원 기준</span><strong id="dream-living-years">약 23.0년</strong></div>
+        <div class="dream-life-item" data-key="soup"><span>세후 국밥 한 그릇 (10,000원 가정)</span><strong id="dream-soup">138,073그릇</strong></div>
+        <div class="dream-life-item" data-key="interest"><span>연 3.5% 예금 단순 가정 · 월 이자</span><strong id="dream-interest">세전 4,027,149원 · 세후 3,406,968원</strong></div>
+      </div>
+      <p class="hint" id="dream-calc-note">국밥 10,000원 가정 · 예금 이자는 이자소득세 15.4% 적용. 단순 예시이며 금리·세금·상품 조건에 따라 다릅니다.</p>
+      <div class="btn-row">
+        <button type="button" class="btn btn-ghost" id="dream-calc-copy">📋 환산 결과 카드 복사</button>
+      </div>
+      <p class="calc-assumptions" id="dream-calc-assumptions">가정 기준: <span id="assump-salary">세후 연봉 5,000만 원</span> · <span id="assump-living">월 생활비 500만 원</span> · <span id="assump-soup">국밥 10,000원</span> · <span id="assump-interest">예금 연 3.5% 세후(이자소득세 15.4% 제외)</span></p>
+      <p class="defense-note" id="dream-calc-defense">재미·참고용(당첨 보장 없음) · 만 19세 미만 구매 불가 · 도박 문제 상담 1336</p>
+    </article>
+
+    <article class="card" id="gift-table-card">
+      <h3>10년 내 증여재산 공제 참고표</h3>
+      <div class="table-wrap">
+        <table class="guide-table" id="gift-table">
+          <thead><tr><th>증여 관계</th><th>공제 한도 (10년 합산)</th><th>비고</th></tr></thead>
+          <tbody>
+            <tr><td>배우자</td><td class="num">6억 원</td><td>법정 배우자</td></tr>
+            <tr><td>직계존비속</td><td class="num">5천만 원</td><td>미성년 자녀는 2천만 원</td></tr>
+            <tr><td>기타 친족</td><td class="num">1천만 원</td><td>형제자매·사위·며느리 등</td></tr>
+            <tr><td>기타</td><td class="num">0원</td><td>그 밖의 사람</td></tr>
+          </tbody>
+        </table>
+      </div>
+      <p class="hint gift-note">증여재산 공제는 10년 동안 합산해 적용합니다. 증여세·세금 계산은 개인의 상황에 따라 달라질 수 있으므로 실제 신고·납부 전 세무사 또는 관할 세무서에 확인하세요.</p>
+    </article>
+  </section>
+
+  <!-- ===================================================== 5) 수령방법·가이드 -->
+  <section id="guide" class="panel" data-panel="guide" hidden>
+    <div class="section-head">
+      <p class="eyebrow">📋 수령방법·가이드</p>
+      <h2>로또 당첨금 수령 방법과 최신 제도 안내</h2>
+      <p class="lead">등수별 수령처, 2027년 1월 9일 추첨분(1258회)부터 시행되는 인터넷 구매 온라인 수령, 페이코 복권지갑, 지급기한 1년을 한 번에 확인하세요.</p>
+    </div>
+
+    <div class="highlight-banner" id="online-claim-banner">
+      <div class="banner-top">
+        <span class="new-badge">2026-12-23 최신 개편</span>
+        <span class="hint">동행복권 발표</span>
+      </div>
+      <strong>2027년 1월 9일 추첨분(1258회)부터 인터넷 구매 로또 200만 원 초과 당첨금도 은행 방문 없이 예치금 계좌 온라인 수령 가능!</strong>
+      <span class="sub">단, 판매점에서 구매한 종이 복권은 계속 NH농협은행 영업점(본점 또는 지역 지점) 방문이 필요합니다. 1258회 이전 추첨분의 인터넷 구매 200만 원 초과 당첨금도 기존처럼 은행 방문 대상입니다.</span>
+    </div>
+
+    <article class="card" id="guide-receive-card">
+      <h3>등수별 수령처</h3>
+      <div class="table-wrap">
+        <table class="guide-table" id="receive-table">
+          <thead>
+            <tr><th>구분</th><th>기준·당첨금</th><th>판매점 구입 (종이 복권)</th><th>인터넷 구입</th></tr>
+          </thead>
+          <tbody>
+            <tr>
+              <td><strong>1등</strong></td>
+              <td>6개 일치<br><small>변동 · 통상 3억 초과</small></td>
+              <td>NH농협은행 <strong>본점</strong> 직접 방문 (신분증·복권 지참)</td>
+              <td>1258회(2027-01-09 추첨분)부터 <strong>예치금 계좌 온라인 수령</strong> — 그 전 추첨분은 NH농협은행 본점 방문</td>
+            </tr>
+            <tr>
+              <td><strong>2등</strong></td>
+              <td>5개+보너스<br><small>변동 · 통상 200만 초과</small></td>
+              <td>NH농협은행 <strong>영업점</strong>(지역 본부·지점) 방문 — <strong>지역 농·축협 불가</strong></td>
+              <td>1258회부터 <strong>예치금 계좌 온라인 수령</strong> — 그 전 추첨분은 NH농협은행 영업점 방문</td>
+            </tr>
+            <tr>
+              <td><strong>3등</strong></td>
+              <td>5개 일치<br><small>변동 · 200만 원 전후</small></td>
+              <td>NH농협은행 <strong>영업점</strong> 방문 — <strong>지역 농·축협 불가</strong> (200만 초과 시 신분증 필수)</td>
+              <td><strong>200만 원 이하</strong> 예치금 자동 입금 / <strong>초과</strong> 시 1258회부터 온라인 수령</td>
+            </tr>
+            <tr>
+              <td><strong>4등·5등</strong></td>
+              <td>4개·3개 일치<br><small>고정 5만 원 · 5천 원</small></td>
+              <td>전국 로또 <strong>판매점</strong> 또는 NH농협은행 영업점</td>
+              <td>동행복권 <strong>예치금 계좌</strong> 자동 입금 (온라인 수령)</td>
+            </tr>
+          </tbody>
+        </table>
+      </div>
+      <div class="warn-box" id="farm-coop-warning"><strong>⚠️ 지역 농·축협 불가 주의:</strong> 1~3등(은행 지급 대상) 당첨금은 NH농협은행 영업점(1등 본점 · 2·3등 지역 본부·지점)에서만 지급합니다. 지역 농업협동조합·축산업협동조합(농·축협)에서는 수령할 수 없으니 방문 전에 꼭 확인하세요.</div>
+      <div class="bank-card" id="nh-bank-card">
+        <strong>NH농협은행 본점</strong>
+        <span>서울 중구 통일로 120 · 서대문역 5번 출구</span>
+        <a href="https://map.naver.com/p/search/NH%EB%86%8D%ED%98%91%EC%9D%80%ED%96%89%20%EB%B3%B8%EC%A0%90" target="_blank" rel="noopener noreferrer" id="nh-bank-map-link">네이버지도에서 위치 보기 ↗</a>
+        <span class="hint">운영 시간·휴무일은 방문 전 NH농협은행에 확인하세요. 신분증과 복권 원본을 지참해야 합니다.</span>
+      </div>
+    </article>
+
+    <article class="card" id="payco-card">
+      <h3>페이코 복권지갑 안내</h3>
+      <p><strong>페이코 복권지갑</strong>은 2026년 8월 18일 시행된 동행복권 연계 서비스로, 복권 QR을 등록하면 당첨 알림과 미수령 당첨금 자동 지급을 받을 수 있습니다.</p>
+      <ul class="check-list">
+        <li>QR 등록은 동행복권 공식 누리집·앱 안내에 따라 본인이 직접 진행하세요.</li>
+        <li>등록 방법·지급 조건·대상 회차는 동행복권과 페이코 공식 공지를 확인하세요.</li>
+        <li><strong>복권 실물을 반드시 보관하세요!</strong> 자동 지급이 확인되기 전에는 실물 복권을 버리거나 훼손하지 마세요.</li>
+      </ul>
+    </article>
+
+    <article class="card" id="buy-time-card">
+      <h3>⏰ 로또 판매시간·마감·모바일 구매 1분 정리</h3>
+      <p class="buy-summary" id="buy-mobile-summary">복똑방 앱은 QR·모바일 슬립 보조용으로 직접 결제 불가. 동행복권 모바일 웹 구매는 평일(월~금) 06:00~24:00, PC 합산 1회차 5,000원 한도, 주말(토·일) 불가 조건을 따릅니다(구매 전 공식 화면에서 당일 가능 여부를 확인하세요).</p>
+      <div class="guide-info-grid">
+        <div class="info-tile"><span>추첨 방송</span><strong>매주 토요일 20:35경</strong><small>MBC 생방송</small></div>
+        <div class="info-tile"><span>오프라인·PC 판매시간</span><strong>일~금 06:00~24:00</strong><small>토요일은 06:00~20:00 마감</small></div>
+        <div class="info-tile"><span>모바일 웹 구매</span><strong>평일(월~금) 06:00~24:00</strong><small>주말(토·일) 불가 · 2026-02-09 시작</small></div>
+        <div class="info-tile"><span>인터넷 구매 한도</span><strong>1인 1회차 5,000원</strong><small>PC·모바일 합산</small></div>
+      </div>
+      <div class="table-wrap">
+        <table class="guide-table buy-condition-table" id="buy-condition-table">
+          <caption>구매 채널별 조건 한눈에 보기</caption>
+          <thead><tr><th>구분</th><th>구매 조건</th></tr></thead>
+          <tbody>
+            <tr id="buy-row-bokttok">
+              <td><strong>복똑방 앱</strong></td>
+              <td>QR·모바일 슬립 보조용 · <strong>직접 결제(구매)는 불가</strong> — 결제는 동행복권 공식 경로(모바일 웹·PC·판매점) 이용</td>
+            </tr>
+            <tr id="buy-row-mobile">
+              <td><strong>모바일 웹 구매</strong></td>
+              <td>평일(월~금) <strong>06:00~24:00</strong> · <strong>주말(토·일) 불가</strong> · <strong>PC 합산 1회차 5,000원 한도</strong> · 별도 앱 없이 동행복권 모바일 웹(<strong>2026-02-09</strong> 시작) · 구매 전 공식 화면에서 당일 가능 여부 확인</td>
+            </tr>
+            <tr id="buy-row-pc">
+              <td><strong>PC 인터넷 구매</strong></td>
+              <td>일~금 <strong>06:00~24:00</strong> · 토요일 06:00~20:00 마감 · 모바일 웹과 합산 1인 1회차 <strong>5,000원</strong> 한도</td>
+            </tr>
+            <tr id="buy-row-offline">
+              <td><strong>오프라인 판매점</strong></td>
+              <td>일~금 <strong>06:00~24:00</strong> · <strong>토요일은 06:00~20:00 마감</strong> · 추첨 방송은 매주 토요일 <strong>20:35경</strong>(MBC 생방송)</td>
+            </tr>
+          </tbody>
+        </table>
+      </div>
+      <ul class="check-list">
+        <li><strong>추첨 방송</strong>은 매주 토요일 <strong>20:35경</strong>(MBC 생방송), 오프라인·PC 판매는 일~금 <strong>06:00~24:00</strong>이고 <strong>토요일은 06:00~20:00 마감</strong>입니다.</li>
+        <li><strong>모바일 웹 구매</strong>는 별도 앱 없이 동행복권 모바일 웹에서 이용 가능하며 <strong>2026-02-09</strong> 시작됐어요. 동행복권 공식 이용안내 기준 <strong>평일(월~금) 06:00~24:00</strong>·<strong>주말(토·일) 불가</strong> 조건이며 <strong>PC 합산 1회차 5,000원 한도</strong>가 적용됩니다. 구매 전 공식 화면에서 당일 가능 여부를 확인하세요.</li>
+        <li><strong>복똑방 앱</strong>은 QR·모바일 슬립 보조용이며 <strong>직접 결제(구매)는 불가</strong>합니다. 결제는 동행복권 공식 경로를 이용하세요.</li>
+        <li><strong>인터넷 구매 한도</strong>는 1인 1회차 <strong>5,000원</strong>(PC·모바일 합산)입니다.</li>
+        <li><strong>훼손 복권</strong>은 1/2 이상 원형이 유지되고 데이터·검증번호를 인식할 수 있으면 지급됩니다. 분실·재발급은 불가능하니 실물 복권을 반드시 보관하세요.</li>
+      </ul>
+      <p class="hint">운영 시간·마감 시각은 동행복권 공식 안내를 기준으로 하며 변경될 수 있으니 구매 전 공식 누리집에서 확인하세요.</p>
+    </article>
+
+    <article class="card" id="store-find-card">
+      <h3>📍 배출점·내 주변 판매점 바로 찾기</h3>
+      <p>1256회 1등 15게임의 구매방식은 <strong>자동 12게임 · 수동 2게임 · 반자동 1게임</strong>으로 공식 발표됐어요.</p>
+      <div class="store-links">
+        <a class="btn btn-ghost" href="https://www.dhlottery.co.kr/" target="_blank" rel="noopener noreferrer" id="store-official-link">동행복권 공식 당첨/배출점 확인 ↗</a>
+        <a class="btn btn-ghost" href="https://map.naver.com/p/search/%EB%A1%9C%EB%98%90%20%ED%8C%90%EB%A7%A4%EC%A0%90" target="_blank" rel="noopener noreferrer" id="store-map-link">네이버지도 내 주변 로또 판매점 ↗</a>
+      </div>
+      <div class="warn-box" id="store-honest-note">어느 판매점에서 사도 1등 확률(1/8,145,060)은 동일합니다. 특정 판매점을 '명당'으로 추천하거나 확률이 더 높은 곳으로 안내하지 않습니다.</div>
+    </article>
+
+    <article class="card" id="dday-card">
+      <h3>지급기한 1년 D-Day 계산기</h3>
+      <form id="dday-form" novalidate>
+        <label class="field" for="dday-date">추첨일 입력
+          <input type="date" id="dday-date" value="2026-12-26" min="2000-01-01" max="2035-12-31">
+        </label>
+      </form>
+      <div class="dday-result" id="dday-result" aria-live="polite">
+        <div><span>지급개시일</span><strong id="dday-start">2026-12-27 (일)</strong></div>
+        <div><span>지급기한 만료일</span><strong id="dday-expire">2027-12-26 (일)</strong></div>
+        <div class="dday-big" id="dday-left-box"><span>남은 일수</span><strong id="dday-left">D-363</strong></div>
+      </div>
+      <p class="hint" id="dday-note">로또 당첨금은 추첨일 다음 날부터 지급되며, 지급기한은 추첨일로부터 1년입니다. 기한이 지난 당첨금은 지급되지 않으니 미리 확인하세요.</p>
+    </article>
+
+    <article class="card" id="faq-card">
+      <h3>자주 묻는 질문 (FAQ)</h3>
+      <details class="faq-item">
+        <summary>로또 당첨금 세금은 어떻게 계산되나요?</summary>
+        <div class="faq-body"><p>200만 원 이하 당첨금은 비과세입니다. 200만 원을 초과하면 복권 구입비 1,000원을 공제한 과세표준에 대해 3억 원 이하 구간은 소득세 20%, 3억 원 초과 구간은 소득세 30%(누진)가 적용되고, 여기에 소득세의 10%인 지방소득세가 더해집니다. 각 단계에서 10원 미만은 절사합니다. 실제 세액은 개인 상황에 따라 다를 수 있으므로 세무사 또는 관할 세무서에서 확인하세요.</p></div>
+      </details>
+      <details class="faq-item">
+        <summary>인터넷으로 구매한 로또가 200만 원을 넘으면 어디서 받나요?</summary>
+        <div class="faq-body"><p>2027년 1월 9일 추첨분(1258회)부터 인터넷 구매 로또의 200만 원 초과 당첨금은 은행 방문 없이 동행복권 예치금 계좌로 온라인 수령할 수 있습니다. 1258회 이전 추첨분은 기존처럼 NH농협은행 영업점을 방문해야 하며, 판매점에서 구매한 종이 복권은 계속 NH농협은행 영업점(본점 또는 지역 지점) 방문이 필요합니다.</p></div>
+      </details>
+      <details class="faq-item">
+        <summary>로또 당첨금 지급기한은 얼마나 되나요?</summary>
+        <div class="faq-body"><p>당첨금 지급기한은 추첨일로부터 1년입니다. 지급 개시일은 추첨일 다음 날이며, 기한이 지난 당첨금은 지급되지 않으므로 위 지급기한 계산기로 미리 확인하세요.</p></div>
+      </details>
+      <details class="faq-item">
+        <summary>지역 농·축협에서도 당첨금을 받을 수 있나요?</summary>
+        <div class="faq-body"><p>200만 원을 초과하는 당첨금은 NH농협은행 영업점(본점·지역 본부·지점)에서만 수령할 수 있으며, 지역 농업협동조합·축산업협동조합(농·축협)에서는 지급하지 않습니다. 방문 전 해당 지점에 확인하세요.</p></div>
+      </details>
+      <details class="faq-item">
+        <summary>슬롯·사주 오행 번호가 당첨 확률을 높여 주나요?</summary>
+        <div class="faq-body"><p>아니요. 로또 6/45 추첨은 매 회 독립 시행이며 어떤 번호 조합도 1등 확률 1/8,145,060으로 같습니다. 슬롯과 사주 오행 조합은 재미와 참고용이며 당첨을 보장하거나 확률을 높이지 않습니다.</p></div>
+      </details>
+      <details class="faq-item">
+        <summary>페이코 복권지갑은 무엇이고 실물 복권은 어떻게 보관하나요?</summary>
+        <div class="faq-body"><p>페이코 복권지갑은 2026년 8월 18일 시행된 동행복권 연계 서비스로, 복권 QR을 등록하면 당첨 알림과 미수령 당첨금 자동 지급 안내를 받을 수 있습니다. 등록·지급 조건은 동행복권과 페이코 공식 안내를 확인하세요. 복권 실물은 반드시 보관하고, 자동 지급이 확인되기 전에는 버리거나 훼손하지 마세요.</p></div>
+      </details>
+    </article>
+
+    <div class="legal-note" id="guide-legal-note">
+      <p>동행복권·기획예산처·복권위원회 공식·제휴 서비스가 아닌 비공식 정보·재미 서비스입니다.</p>
+      <p>만 19세 미만 청소년은 복권을 구매할 수 없습니다. 과도한 구매를 주의하세요. 도박 문제 상담: 한국도박문제예방치유원 1336</p>
+    </div>
+  </section>
+</main>
+
+<footer class="site-footer">
+  <div class="wrap">
+    <div class="footer-brand">
+      <span class="brand-mark" aria-hidden="true">
+        <svg viewBox="0 0 32 32" xmlns="http://www.w3.org/2000/svg">
+          <circle cx="9.5" cy="16" r="6.5" fill="#f5c400"/>
+          <circle cx="16" cy="10" r="6" fill="#ffffff" fill-opacity="0.95"/>
+          <circle cx="22.5" cy="16" r="6.5" fill="#0f7b3f"/>
+          <circle cx="16" cy="16" r="2.2" fill="#1f5fd6"/>
+        </svg>
+      </span>
+      <span data-site-name>로또체크메이트</span>
+      <small data-site-name-en>LottoCheckMate</small>
+      <small data-site-tagline>로또 6/45 당첨결과·슬롯 추천·사주 오행·실수령 계산을 한 곳에서</small>
+    </div>
+    <div class="footer-legal footer-disclaimer" id="footer-legal">
+      <p>동행복권·기획예산처·복권위원회 공식·제휴 서비스가 아닌 비공식 정보·재미 서비스입니다.</p>
+      <p>로또 6/45 추첨은 매 회 독립 시행(1등 확률 1/8,145,060)이며, 모든 번호 조합·사주 오행·슬롯 결과는 재미와 참고용으로 당첨을 보장하거나 확률을 높이지 않습니다.</p>
+      <p>만 19세 미만 청소년은 복권을 구매할 수 없습니다. 과도한 구매를 주의하세요. 도박 문제 상담: 한국도박문제예방치유원 1336</p>
+    </div>
+    <div class="footer-links">
+      <a href="legal.html">법적 고지·개인정보처리방침</a>
+      <a href="https://www.dhlottery.co.kr/" target="_blank" rel="noopener noreferrer">동행복권 공식 누리집 ↗</a>
+      <a href="#draws" data-tab="draws">당첨결과</a>
+      <a href="#guide" data-tab="guide">수령방법</a>
+    </div>
+    <p class="footer-copy">© 2026 <span data-site-name>로또체크메이트</span> · 비공식 정보·재미 서비스 · 이름·생년월일은 브라우저에서만 계산됩니다.</p>
+  </div>
+</footer>
+
+<nav class="bottom-nav" aria-label="모바일 주요 메뉴">
+  <a class="bnav-item is-active" data-tab="draws" href="#draws" id="bnav-draws"><span class="ic" aria-hidden="true">🎯</span>당첨결과</a>
+  <a class="bnav-item" data-tab="slot" href="#slot" id="bnav-slot"><span class="ic" aria-hidden="true">🎰</span>슬롯</a>
+  <a class="bnav-item" data-tab="saju" href="#saju" id="bnav-saju"><span class="ic" aria-hidden="true">🔮</span>사주</a>
+  <a class="bnav-item" data-tab="tax" href="#tax" id="bnav-tax"><span class="ic" aria-hidden="true">💰</span>세금</a>
+  <a class="bnav-item" data-tab="guide" href="#guide" id="bnav-guide"><span class="ic" aria-hidden="true">📋</span>가이드</a>
+</nav>
+
+<!-- 고정수 / 제외수 선택 모달 -->
+<div class="modal" id="modal-fixed" hidden>
+  <div class="modal-backdrop" data-close-modal></div>
+  <div class="modal-panel" role="dialog" aria-modal="true" aria-labelledby="modal-title">
+    <div class="modal-head">
+      <h3 id="modal-title">고정수 / 제외수 선택</h3>
+      <button type="button" class="icon-btn" data-close-modal aria-label="닫기">✕</button>
+    </div>
+    <p class="hint">고정수는 5게임 모두에 포함되고(최대 5개), 제외수는 5게임 모두에서 빠집니다. 같은 번호를 둘 다 선택할 수 없습니다.</p>
+    <div class="pick-group">
+      <div class="pick-label"><strong>고정수</strong><span id="fixed-count-label">0 / 5</span></div>
+      <div class="pick-grid" id="fixed-grid"></div>
+    </div>
+    <div class="pick-group">
+      <div class="pick-label"><strong>제외수</strong><span id="excluded-count-label">0 / 39</span></div>
+      <div class="pick-grid" id="excluded-grid"></div>
+    </div>
+    <p class="modal-msg" id="modal-msg" role="alert"></p>
+    <div class="modal-actions">
+      <button type="button" class="btn btn-ghost" id="modal-reset">초기화</button>
+      <button type="button" class="btn btn-primary" id="modal-apply">적용</button>
+    </div>
+  </div>
+</div>
+
+<div class="modal" id="modal-bookmark" hidden>
+  <div class="modal-backdrop" data-close-bookmark></div>
+  <div class="modal-panel bookmark-panel" role="dialog" aria-modal="true" aria-labelledby="bookmark-title">
+    <div class="modal-head">
+      <h3 id="bookmark-title">⭐ 즐겨찾기 · 홈 화면에 추가</h3>
+      <button type="button" class="icon-btn" data-close-bookmark aria-label="닫기">✕</button>
+    </div>
+    <p class="hint">자주 보는 로또체크메이트를 즐겨찾기(북마크)나 홈 화면에 두고 필요할 때 바로 열어 보세요.</p>
+    <div class="bookmark-grid">
+      <div class="bookmark-card" id="bookmark-pc">
+        <h4>💻 PC</h4>
+        <p>Windows/Linux: Ctrl + D</p>
+        <p>Mac: Cmd(⌘) + D</p>
+      </div>
+      <div class="bookmark-card" id="bookmark-mobile">
+        <h4>📱 모바일</h4>
+        <p>Android Chrome: 메뉴(⋮) → 홈 화면에 추가</p>
+        <p>iPhone Safari: 공유(□↑) → 홈 화면에 추가</p>
+      </div>
+    </div>
+    <p class="bookmark-honest">브라우저 보안 정책상 자동 북마크 등록은 지원되지 않아 바로 따라 하실 수 있게 안내합니다.</p>
+    <div class="bookmark-url-wrap"><code id="bookmark-url"></code></div>
+    <div class="btn-row">
+      <button type="button" class="btn btn-primary" id="bookmark-copy">📋 현재 주소 복사</button>
+      <button type="button" class="btn btn-ghost" data-close-bookmark>닫기</button>
+    </div>
+  </div>
+</div>
+
+<div class="toast" id="toast" role="status" aria-live="polite"></div>
+
+<script src="data/config.js"></script>
+<script src="data/draws.js"></script>
+<script src="calc.js"></script>
+<script src="app.js"></script>
+</body>
+</html>
