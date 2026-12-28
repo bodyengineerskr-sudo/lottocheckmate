@@ -1,6 +1,8 @@
 /*!
  * app.js — 로또체크메이트(LottoCheckMate) UI 런타임
- * · 모든 계산은 calc.js(로컬) · 외부 전송·fetch·XHR 0건
+ * · 모든 계산은 calc.js(로컬) · fetch·XHR·비콘 0건
+ * · 외부 통신은 GA4 gtag('event') 핵심 퍼널 4종(slot_spin·saju_generate·dream_convert·favorite_check)만,
+ *   이름·생년월일·입력 번호·즐겨찾기 저장 내용 등 PII는 전송하지 않음(gaEvent 화이트리스트)
  * · 이름·생년월일은 메모리에서만 계산(입력값을 저장하지 않음) · 슬롯 보관함은 사용자가 누를 때만 localStorage
  */
 (function () {
@@ -72,6 +74,22 @@
   }
   function parseDigits(v) {
     return Number(String(v == null ? "" : v).replace(/[^0-9]/g, "")) || 0;
+  }
+
+  /* ------------------------------------------------------------ GA4 (핵심 퍼널 4종만 · PII 0건) */
+  var GA4_EVENTS = { slot_spin: true, saju_generate: true, dream_convert: true, favorite_check: true };
+  var GA4_PARAM_KEYS = ["spread", "round", "has_hour", "count"];
+  function gaEvent(name, params) {
+    if (!CFG.GA4_ID || !GA4_EVENTS[name]) return;
+    var safe = {};
+    if (params) {
+      GA4_PARAM_KEYS.forEach(function (k) {
+        if (params[k] !== undefined && params[k] !== null) safe[k] = params[k];
+      });
+    }
+    if (typeof window.gtag === "function") {
+      try { window.gtag("event", name, safe); } catch (e) {}
+    }
   }
 
   var toastTimer = null;
@@ -734,6 +752,7 @@
       spread: slotState.spread,
       ts: new Date().toISOString()
     };
+    gaEvent("slot_spin", { spread: slotState.spread ? 1 : 0 });
 
     var results = qs("#slot-results");
     var metaEl = qs("#slot-result-meta");
@@ -1392,6 +1411,7 @@
       }
       sajuState.result = result;
       renderSaju(result);
+      gaEvent("saju_generate", { round: result.input.round, has_hour: Number(hour) >= 0 ? 1 : 0 });
       toast(result.input.round + "회 사주 5게임을 계산했어요");
     });
 
@@ -1624,6 +1644,7 @@
       }
     });
     favState.grading = grading;
+    gaEvent("favorite_check", { count: list.length });
     renderFavorites();
     var sum = qs("#fav-grade-summary");
     if (sum) {
@@ -1864,6 +1885,7 @@
     qsa("#dream-panel .dream-chip").forEach(function (ch) {
       ch.classList.toggle("is-active", ch.getAttribute("data-id") === res.id);
     });
+    gaEvent("dream_convert", { round: res.round });
     if (scroll && out.scrollIntoView) {
       out.scrollIntoView({ block: "nearest", behavior: prefersReducedMotion() ? "auto" : "smooth" });
     }
