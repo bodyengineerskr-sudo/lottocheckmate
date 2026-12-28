@@ -1,0 +1,43 @@
+name: Update Lotto Draws (Weekly)
+
+# 매주 토요일 21:10 KST (UTC 토요일 12:10) — 추첨 방송(20:35 KST) 이후 공식 발표 반영 대기
+on:
+  schedule:
+    - cron: '10 12 * * 6'
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+concurrency:
+  group: update-lotto-draws
+  cancel-in-progress: false
+
+jobs:
+  update-draws:
+    name: 동행복권 공식 JSON 확인 → data/draws.js 갱신
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    steps:
+      - name: Checkout repository
+        uses: actions/checkout@v4
+
+      - name: Set up Python
+        uses: actions/setup-python@v5
+        with:
+          python-version: '3.x'
+
+      - name: Check for a new draw round (standard library only, $0)
+        run: python3 scripts/update_draws.py
+
+      - name: Commit and push only when data/draws.js changed
+        run: |
+          if git diff --quiet -- data/draws.js; then
+            echo "변경 없음 — 커밋·푸시 생략 (미발표·점검·차단 시 기존 파일 보존)"
+            exit 0
+          fi
+          git config user.name "github-actions[bot]"
+          git config user.email "41898283+github-actions[bot]@users.noreply.github.com"
+          git add data/draws.js
+          git commit -m "chore(draws): 주간 당첨번호 자동 갱신 ($(date -u +%Y-%m-%d))"
+          git push
