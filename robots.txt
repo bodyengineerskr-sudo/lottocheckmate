@@ -1,0 +1,5 @@
+User-agent: *
+Allow: /
+
+# 로또체크메이트(LottoCheckMate) robots.txt — GitHub Pages 라이브
+Sitemap: https://bodyengineerskr-sudo.github.io/lottocheckmate/sitemap.xml
