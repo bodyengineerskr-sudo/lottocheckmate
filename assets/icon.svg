@@ -1,0 +1,16 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512" role="img" aria-label="로또체크메이트">
+  <defs>
+    <linearGradient id="lcm-ig" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#1f5fd6"/>
+      <stop offset="1" stop-color="#0b3f9e"/>
+    </linearGradient>
+  </defs>
+  <rect width="512" height="512" rx="120" fill="url(#lcm-ig)"/>
+  <circle cx="172" cy="276" r="86" fill="#f5c400"/>
+  <circle cx="340" cy="276" r="86" fill="#0f7b3f"/>
+  <circle cx="256" cy="176" r="80" fill="#ffffff" fill-opacity="0.95"/>
+  <circle cx="172" cy="276" r="34" fill="none" stroke="#1a1400" stroke-width="16"/>
+  <circle cx="340" cy="276" r="34" fill="none" stroke="#ffffff" stroke-width="16"/>
+  <path d="M220 280 L248 308 L300 246" fill="none" stroke="#ffffff" stroke-width="24" stroke-linecap="round" stroke-linejoin="round"/>
+  <path d="M256 388 v52 M230 414 h52" stroke="#fde68a" stroke-width="24" stroke-linecap="round"/>
+</svg>
