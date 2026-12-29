@@ -118,6 +118,31 @@
   ]
 }
 </script>
+<!-- AEO 100 (2026-12-29): WebSite + Organization JSON-LD -->
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "WebSite",
+      "@id": "https://bodyengineerskr-sudo.github.io/lottocheckmate/#website",
+      "name": "로또체크메이트",
+      "alternateName": "LottoCheckMate",
+      "url": "https://bodyengineerskr-sudo.github.io/lottocheckmate/",
+      "inLanguage": "ko-KR",
+      "description": "로또 6/45 최근 회차 당첨번호·등수별 당첨금, 세금·실수령액 계산, 슬롯·사주 오행·꿈해몽 번호 조합, 수령방법·판매시간 안내를 제공하는 무료 비공식 정보·재미 서비스. 동행복권·기획예산처·복권위원회와 무관하다."
+    },
+    {
+      "@type": "Organization",
+      "@id": "https://bodyengineerskr-sudo.github.io/lottocheckmate/#organization",
+      "name": "로또체크메이트",
+      "alternateName": "LottoCheckMate",
+      "url": "https://bodyengineerskr-sudo.github.io/lottocheckmate/",
+      "description": "로또체크메이트는 로또 6/45 당첨번호와 세금·실수령 계산 정보를 정리해 보여 주는 독립 민간 서비스다. 동행복권·기획예산처·복권위원회와 무관한 비공식 서비스이며, 복권 구매·판매를 중개하지 않고 만 19세 미만은 복권을 구매할 수 없다."
+    }
+  ]
+}
+</script>
 </head>
 <body data-page="home">
 <a class="skip-link" href="#main">본문 건너뛰기</a>
@@ -183,7 +208,7 @@
     <div class="section-head">
       <p class="eyebrow">🎯 당첨결과</p>
       <h1>로또 6/45 최신 당첨번호와 등수별 당첨금</h1>
-      <p class="lead">동행복권 공식 발표 기준 최근 10회(1247~1256회) 당첨번호를 정리했습니다. 모든 수치는 실제 발표·보도 실측치이며, 확인되지 않은 항목은 지어내지 않고 — 또는 “공식 발표 확인”으로 표시합니다.</p>
+      <p class="lead">동행복권 공식 발표 기준 최근 10회(1247~1256회) 당첨번호를 정리했습니다. 로또 당첨금은 200만 원 이하 세금이 없고 3억 원 이하는 22%, 3억 원 초과는 33%를 적용해 실수령액을 계산하며 지급기한은 1년입니다. 모든 수치는 실제 발표·보도 실측치이고 확인되지 않은 항목은 지어내지 않고 “공식 발표 확인”으로 표시합니다. 동행복권과 무관한 비공식 정보·재미 서비스입니다.</p>
     </div>
 
     <article class="card draw-hero" id="draw-hero" aria-live="polite">
@@ -221,7 +246,7 @@
 
     <div class="card" id="draw-history-card">
       <div class="card-head">
-        <h2>최근 10회 당첨번호 <span class="muted">1247 ~ 1256회</span></h2>
+        <h2>최근 10회 <span class="muted">1247 ~ 1256회</span> 로또 당첨번호는 무엇인가요?</h2>
         <label class="select-label" for="draw-select">회차 선택
           <select id="draw-select" aria-label="회차 선택"></select>
         </label>
@@ -337,7 +362,7 @@
   <section id="slot" class="panel" data-panel="slot" hidden>
     <div class="section-head">
       <p class="eyebrow">🎰 슬롯 번호 추천</p>
-      <h2>슬롯머신으로 뽑는 5게임 번호</h2>
+      <h2>슬롯머신으로 뽑는 로또 5게임 번호는 어떻게 만드나요?</h2>
       <p class="lead">6개 릴이 01~45 숫자를 촤르륵 돌다가 왼쪽부터 차례로 멈추며 A~E 5게임을 만들어요. 고정수·제외수와 겹치지 않는 분산 모드로 원하는 방식대로 조합할 수 있습니다.</p>
     </div>
 
@@ -408,7 +433,7 @@
   <section id="saju" class="panel" data-panel="saju" hidden>
     <div class="section-head">
       <p class="eyebrow">🔮 사주·띠 추천</p>
-      <h2>생년월일 사주 오행으로 뽑는 5게임</h2>
+      <h2>생년월일 사주 오행으로 로또 번호는 어떻게 뽑나요?</h2>
       <p class="lead">12간지 띠와 60갑자, 태어난 연·월·일(및 시)의 천간·지지 오행 분포를 계산해 부족한 오행을 보강한 5게임을 만들어요. 같은 이름·생년월일·시진·회차는 항상 같은 번호가 나오고, 회차가 바뀌면 새 번호가 생성됩니다.</p>
     </div>
 
@@ -548,7 +573,7 @@
   <section id="tax" class="panel" data-panel="tax" hidden>
     <div class="section-head">
       <p class="eyebrow">💰 실수령 계산기</p>
-      <h2>로또 당첨금 세금과 실수령액 계산</h2>
+      <h2>로또 1등 당첨금, 세금 빼고 실수령액은 얼마인가요?</h2>
       <p class="lead">200만 원 이하 비과세, 3억 원 이하 22%(소득세 20%+지방소득세 2%), 3억 원 초과 33% 구간을 적용해 소득세·지방소득세·실수령액을 계산합니다.</p>
     </div>
 
@@ -641,7 +666,7 @@
   <section id="guide" class="panel" data-panel="guide" hidden>
     <div class="section-head">
       <p class="eyebrow">📋 수령방법·가이드</p>
-      <h2>로또 당첨금 수령 방법과 최신 제도 안내</h2>
+      <h2>로또 당첨금 수령 방법과 1258회부터 달라지는 점은 무엇인가요?</h2>
       <p class="lead">등수별 수령처, 2027년 1월 9일 추첨분(1258회)부터 시행되는 인터넷 구매 온라인 수령, 페이코 복권지갑, 지급기한 1년을 한 번에 확인하세요.</p>
     </div>
 
@@ -867,6 +892,26 @@
       <a href="#draws" data-tab="draws">당첨결과</a>
       <a href="#guide" data-tab="guide">수령방법</a>
     </div>
+    <!-- ▼ MATE_FAMILY_SNIPPET:lottocheckmate ▼ -->
+    <style>
+    .mate-family{display:flex;flex-wrap:wrap;align-items:center;gap:6px 12px;margin:14px 0 4px;padding-top:12px;border-top:1px dashed var(--line);font-size:12.5px;line-height:1.5;color:var(--muted);word-break:keep-all}
+    .mate-family__label{font-weight:700;letter-spacing:.01em}
+    .mate-family a{color:var(--text);font-weight:600;text-decoration:none;white-space:nowrap;padding:2px 0;border-bottom:1px solid transparent}
+    .mate-family a:hover,.mate-family a:focus-visible{color:var(--brand);border-bottom-color:var(--brand)}
+    .mate-family a:focus-visible{outline:2px solid var(--brand);outline-offset:2px;border-radius:3px}
+    .mate-family__self{color:var(--brand);font-weight:800;white-space:nowrap}
+    @media (max-width:430px){.mate-family{gap:4px 10px;font-size:12px}}
+    </style>
+    <nav class="mate-family" aria-label="메이트 패밀리">
+      <span class="mate-family__label">메이트 패밀리</span>
+      <a href="https://bodyengineerskr-sudo.github.io/stock-compare-hub/?utm_source=lottocheckmate&amp;utm_medium=footer&amp;utm_campaign=mate_family" target="_blank" rel="noopener" data-mf="jusikmate">주식메이트</a>
+      <a href="https://bodyengineerskr-sudo.github.io/yoyangmate/?utm_source=lottocheckmate&amp;utm_medium=footer&amp;utm_campaign=mate_family" target="_blank" rel="noopener" data-mf="yoyangmate">요양메이트</a>
+      <a href="https://bodyengineerskr-sudo.github.io/safetylawmate-site/?utm_source=lottocheckmate&amp;utm_medium=footer&amp;utm_campaign=mate_family" target="_blank" rel="noopener" data-mf="safetylawmate">안전법규메이트</a>
+      <a href="https://bodyengineerskr-sudo.github.io/jeongbimate/?utm_source=lottocheckmate&amp;utm_medium=footer&amp;utm_campaign=mate_family" target="_blank" rel="noopener" data-mf="jeongbimate">정비메이트</a>
+      <span class="mate-family__self" aria-current="page">로또체크메이트</span>
+    </nav>
+    <script>document.querySelectorAll('.mate-family a[data-mf]').forEach(function(a){a.addEventListener('click',function(){if(window.gtag){window.gtag('event','family_nav_click',{from_site:'lottocheckmate',to_site:a.dataset.mf});}});});</script>
+    <!-- ▲ MATE_FAMILY_SNIPPET:lottocheckmate ▲ -->
     <p class="footer-copy">© 2026 <span data-site-name>로또체크메이트</span> · 비공식 정보·재미 서비스 · 이름·생년월일은 브라우저에서만 계산됩니다.</p>
   </div>
 </footer>
